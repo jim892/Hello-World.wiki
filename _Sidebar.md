@@ -1,2 +1,1 @@
-[[HOME|home]]
-[[Special Page 2|page2]]
+[[My Cool Home Page|Home]]  * [[Special Page 2|Example]]
