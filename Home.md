@@ -1,1 +1,2 @@
-Welcome to the Hello-World wiki!
+MMAP Home Page
+  Here we describe MMAP in general terms.
